@@ -62,11 +62,11 @@ plan:
         - emulated-contract-publish:
             contract-name: product-registry
             emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
-            path: contracts/product-registry.clar
+            path: "contracts\\product-registry.clar"
             clarity-version: 3
         - emulated-contract-publish:
             contract-name: supply-chain-tracker
             emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
-            path: contracts/supply-chain-tracker.clar
+            path: "contracts\\supply-chain-tracker.clar"
             clarity-version: 3
       epoch: "3.1"
